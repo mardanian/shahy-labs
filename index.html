@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shahy Labs — careful, offline-first software</title>
+<meta name="description" content="Shahy Labs is an independent developer in the UK making careful, privacy-respecting apps. Our first app is Riemann, a graphing calculator for Android.">
+<link rel="canonical" href="https://shahy-labs.com/">
+<meta property="og:title" content="Shahy Labs">
+<meta property="og:description" content="Independent developer of Riemann — Graphing Calculator.">
+<meta property="og:url" content="https://shahy-labs.com/">
+<meta property="og:image" content="https://shahy-labs.com/img/riemann.png">
+<link rel="icon" href="img/mark.svg" type="image/svg+xml">
+<style>
+:root{
+  --bg:#f6f4ef; --paper:#fffdf9; --ink:#22262b; --muted:#5d636b; --line:#e3ded4;
+  --accent:#c4691f; --accent-soft:#f3e3d2; --deep:#1f2b26;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#171a1c; --paper:#1f2326; --ink:#e9e5de; --muted:#a3a8ae; --line:#30363a;
+  --accent:#f0a050; --accent-soft:#3a2c1f; --deep:#0f1513;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px}
+header.top{padding:28px 0 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;letter-spacing:.01em;color:var(--ink);text-decoration:none}
+.brand svg{width:30px;height:30px}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 14px;letter-spacing:-.01em}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:620px;margin:0}
+.app{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px;
+  display:grid;grid-template-columns:1fr;gap:24px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.05)}
+@media (min-width:760px){.app{grid-template-columns:1.1fr 1fr;align-items:center}}
+.app-head{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.app-head img{width:72px;height:72px;border-radius:18px}
+.app h2{margin:0;font-size:1.5rem}
+.app .kind{color:var(--muted);margin:2px 0 0;font-size:.95rem}
+.app ul{padding-left:1.1em;margin:14px 0 20px}
+.app li{margin:4px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none;font-size:.98rem}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid var(--line);color:var(--ink)}
+.btn.soon{background:var(--accent-soft);color:var(--accent);cursor:default}
+.shots{display:flex;gap:10px;justify-content:center}
+.shots img{width:31%;max-width:170px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+section{padding:44px 0 0}
+section h2.sec{font-size:1.3rem;margin:0 0 10px}
+.values{display:grid;grid-template-columns:1fr;gap:14px}
+@media (min-width:700px){.values{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.02rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+footer{margin:56px 0 32px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./" aria-label="Shahy Labs home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--deep)"/><path d="M5 21c4-11 7-11 11 0s7 11 11 0" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      Shahy Labs
+    </a>
+  </header>
+
+  <div class="hero">
+    <h1>Careful, offline-first software.</h1>
+    <p>Shahy Labs is an independent developer in the UK. We make focused apps that respect your time and your privacy: no ads, no accounts, no tracking.</p>
+  </div>
+
+  <div class="app">
+    <div>
+      <div class="app-head">
+        <img src="img/riemann.png" alt="Riemann app icon">
+        <div>
+          <h2>Riemann</h2>
+          <p class="kind">Graphing Calculator · Android</p>
+        </div>
+      </div>
+      <p>A full scientific and graphing calculator that works like a real one: exact fractions and surds, graphs, statistics, equations, a spreadsheet, 3D graphs and Python, in one offline app.</p>
+      <div class="btns">
+        <span class="btn soon" aria-disabled="true">Coming soon to Google Play</span>
+        <a class="btn ghost" href="https://riemann-calc.app/">Learn more</a>
+      </div>
+    </div>
+    <div class="shots">
+      <img src="img/riemann-home.webp" alt="Riemann home screen with its tools" loading="lazy">
+      <img src="img/riemann-polar.webp" alt="Polar and parametric curves in Riemann" loading="lazy">
+      <img src="img/riemann-3d.webp" alt="A 3D surface in Riemann" loading="lazy">
+    </div>
+  </div>
+
+  <section>
+    <h2 class="sec">How we build</h2>
+    <div class="values">
+      <div class="card"><h3>Private by design</h3><p>Our apps work offline and collect no personal data.</p></div>
+      <div class="card"><h3>Paid once, no ads</h3><p>You pay for the app, not with your attention.</p></div>
+      <div class="card"><h3>Made with care</h3><p>Every result is tested, and every feature is documented.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Contact</h2>
+    <p>Questions or feedback: <span class="em" data-u="support" data-d="shahy-labs.com">support [at] shahy-labs [dot] com</span></p>
+  </section>
+
+  <footer>
+    <span>© 2026 Shahy Labs · Yousaf Shah</span>
+    <span><a href="https://riemann-calc.app/privacy/">Riemann privacy</a> · <a href="https://riemann-calc.app/terms/">Riemann terms</a></span>
+  </footer>
+</div>
+<script>
+document.querySelectorAll(".em").forEach(function(e){
+  var a=e.dataset.u+"@"+e.dataset.d, l=document.createElement("a");
+  l.href="mailto:"+a; l.textContent=a; e.replaceWith(l);
+});
+</script>
+</body>
+</html>
