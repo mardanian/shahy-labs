@@ -105,7 +105,7 @@ footer{margin:56px 0 32px;padding-top:20px;border-top:1px solid var(--line);colo
 
   <section>
     <h2 class="sec">Contact</h2>
-    <p>Questions or feedback: <span class="em" data-u="support" data-d="shahy-labs.com">support [at] shahy-labs [dot] com</span></p>
+    <p>Questions or feedback: <span class="em" data-e="[[112,112,117,115],[64,116,114,111],[104,97,104,115],[97,108,45,121],[99,46,115,98],[109,111]]">email: enable JavaScript to view</span></p>
   </section>
 
   <footer>
@@ -113,11 +113,6 @@ footer{margin:56px 0 32px;padding-top:20px;border-top:1px solid var(--line);colo
     <span><a href="https://riemann-calc.app/privacy/">Riemann privacy</a> · <a href="https://riemann-calc.app/terms/">Riemann terms</a></span>
   </footer>
 </div>
-<script>
-document.querySelectorAll(".em").forEach(function(e){
-  var a=e.dataset.u+"@"+e.dataset.d, l=document.createElement("a");
-  l.href="mailto:"+a; l.textContent=a; e.replaceWith(l);
-});
-</script>
+<script>document.querySelectorAll(".em[data-e]").forEach(function(e){var a=JSON.parse(e.dataset.e).map(function(k){return k.slice().reverse().map(function(n){return String.fromCharCode(n)}).join("")}).join("");var l=document.createElement("a");l.href="mailto:"+a;l.textContent=a;e.replaceWith(l);});</script>
 </body>
 </html>
